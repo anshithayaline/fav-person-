@@ -1,0 +1,94 @@
+
+
+    <!doctype html>
+    <html lang="en">
+    
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Bootstrap demo</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    </head>
+    
+    <body class="bg-light">
+    
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                   
+                    <div class="card shadow-sm border-0">
+                        <div class="card-header bg-info text-dark text-center py-3">
+                            <h3 class="mb-0 fw-bold">My Favourite Person</h3>
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <img id="profileImg" src="pragg.jpeg" alt="Profile Image" class="rounded-circle mb-3 shadow-sm"
+                                width="140" height="140" style="object-fit: cover;">
+                            <h4 id="personName" class="card-title fw-bold"></h4>
+                            <p id="personRole" class="text-muted mb-3"></p>
+                            <p id="personBio" class="card-text"></p>
+    
+                            <ul class="list-group list-group-flush text-start mt-4">
+                                <li class="list-group-item">
+                                    <strong>Born:</strong> <span id="personBorn"></span>
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Famous For:</strong> <span id="personAchievement"></span>
+                                </li>
+                                <li class="list-group-item">
+                                    <strong>Inspiring Quote:</strong> <em id="personQuote"></em>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+       
+        <script>
+            
+            var favouritePerson = {
+                name: "Rameshbabu Praggnanandhaa",
+                role: "Chess Grandmaster & Arjuna Awardee",
+                imageUrl: "pragg.jpeg",
+                bio: "A chess prodigy from Chennai, India, who became an International Master at age 10 and gained global acclaim after reaching the FIDE World Cup final at 18.",
+                birth_date: "August 10, 2005",
+                achievement: "2023 FIDE World Cup Runner-Up & 2024 Chess Olympiad Gold Medalist",
+                famous_quote: "In chess, you always try to find the best move on the board without worrying about the result."
+            };
+
+           
+            document.getElementById("profileImg").src = favouritePerson.imageUrl;
+            document.getElementById("personName").textContent = favouritePerson.name;
+            document.getElementById("personRole").textContent = favouritePerson.role;
+            document.getElementById("personBio").textContent = favouritePerson.bio;
+
+            
+            document.getElementById("personBorn").textContent = favouritePerson["birth_date"];
+            document.getElementById("personAchievement").textContent = favouritePerson["achievement"];
+
+            var quoteKey = "famous_quote";
+            document.getElementById("personQuote").textContent = '"' + favouritePerson[quoteKey] + '"';
+        </script>
+    
+   
+   
+
+       
+
+
+
+       
+        <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+            crossorigin="anonymous"></script>
+    
+
+
+
+
+
+
+</body>
+</html>
